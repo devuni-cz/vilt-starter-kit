@@ -37,7 +37,7 @@ const show_logo = ref(false)
                             <img
                                 class="size-8 xl:size-10"
                                 src="https://ludwigtomas.cz/source/partners/footer/tomas_ludwig-footer-logo.png"
-                                alt="Tomáš Ludwig - profesionální webový vývojář a programátor"
+                                alt="Devuni - web and application development"
                                 loading="lazy"
                                 width="40"
                                 height="40"
@@ -126,7 +126,7 @@ const show_logo = ref(false)
 
                                     <nav
                                         class="relative grid grid-cols-12 gap-x-5"
-                                        aria-label="Odkazy na portfolio a sociální sítě Tomáše Ludwiga"
+                                        aria-label="Devuni website and social links"
                                     >
                                         <a
                                             class="group col-span-4 flex flex-col items-center"
@@ -170,7 +170,7 @@ const show_logo = ref(false)
                                         <button
                                             class="group col-span-4 flex flex-col items-center"
                                             @click="show_logo = false"
-                                            aria-label="Zavřít informace o Tomáši Ludwigovi"
+                                            aria-label="Close Devuni information"
                                         >
                                             <XMarkIcon
                                                 class="size-8 text-gray-400 transition-all delay-200 duration-100 ease-linear group-hover:text-red-300 xl:size-10"
