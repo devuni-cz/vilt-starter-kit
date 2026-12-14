@@ -24,7 +24,7 @@
         "ext-pdo": "*",
         "ext-session": "*",
         "ext-tokenizer": "*",
-        "inertiajs/inertia-laravel": "3.7.0",
+        "inertiajs/inertia-laravel": "3.8.0",
         "laravel/framework": "^13.42.0",
         "laravel/tinker": "^3.1.0",
         "laravel/wayfinder": "^0.1.23",
